@@ -52,7 +52,7 @@ A React + FastAPI disease prediction web app powered by machine learning. Predic
 
 ### Backend
 ```bash
-pip install -r backend_requirements.txt
+pip install -r requirements.txt
 python -m uvicorn backend:app --reload --port 8000
 ```
 
