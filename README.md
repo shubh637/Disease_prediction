@@ -1,65 +1,83 @@
-# Multiple Disease Prediction System.
-![Home page](https://github.com/shubh637/Disease_prediction/blob/main/website%20example%20images/Screenshot%202024-07-29%20164357.png)
-![disease prediction](https://github.com/shubh637/Disease_prediction/blob/main/website%20example%20images/Screenshot%202024-07-29%20164541.png)
-![diabetics prediction](https://github.com/shubh637/Disease_prediction/blob/main/website%20example%20images/Screenshot%202024-07-29%20164613.png)
-![heart disease](https://github.com/shubh637/Disease_prediction/blob/main/website%20example%20images/Screenshot%202024-07-29%20164639.png)
-![other](https://github.com/shubh637/Disease_prediction/blob/main/website%20example%20images/Screenshot%202024-07-29%20164922.png)
+# Health AI — Disease Prediction System
 
+A React + FastAPI disease prediction web app powered by machine learning. Predict diabetes, heart disease, cardiovascular risk, and 40+ other diseases from symptoms — with appointment booking, test history, and AI health recommendations.
 
-# Why It’s a Good Choice:
+---
 
-## Relevance and Impact:
-Health care and medical diagnosis are critical areas where technology can make a significant difference. A disease prediction system can potentially help in early diagnosis and better patient management.
+## Screenshots
 
-## Involves Advanced Techniques: 
-Implementing this project would require knowledge of advanced ML and DL techniques, which are highly relevant in today's tech landscape. It provides an opportunity to work with algorithms like neural networks, decision trees, and ensemble methods.
+### Home
+![Home](project_images/home.png)
 
-## Data Handling:
-Working with medical data involves data preprocessing, feature extraction, and handling imbalanced datasets, which are valuable skills in data science.
+### Disease Predictor (Symptom-based)
+![Disease Predictor](project_images/disease_predictor.png)
 
-## Real-World Application:
-The project has practical implications and can be demonstrated with real-world data, making it an impressive addition to a portfolio.
+### Diabetes Prediction
+![Diabetes Prediction](project_images/diabetes_prediction.png)
 
-## Interdisciplinary Learning:
-It involves combining knowledge from computer science, data science, and health care, which can be beneficial for understanding interdisciplinary applications.
+### Prediction Result with AI Recommendations
+![Disease Result & AI Recommendations](project_images/disease_result_ai_recommendations.png)
 
-# Components to Include:
-## Data Collection: Gather data from reliable sources such as medical databases or research datasets. This might include patient records, diagnostic images, or lab results.
+### Test History
+![Test History](project_images/test_history.png)
 
-## Data Preprocessing:
-Handle missing values, normalize data, and perform feature engineering. For images, you may need to resize, augment, or preprocess them.
+### Appointment Booking
+![Appointment Booking](project_images/appointment_booking.png)
 
-## Model Building: 
-Implement various ML and DL models. For ML, consider logistic regression, random forests, or SVMs. For DL, explore CNNs for image data or RNNs for sequential data.
+---
 
-## Evaluation: 
-Use metrics like accuracy, precision, recall, F1 score, or ROC-AUC to evaluate model performance. For medical data, focus on metrics that are crucial for clinical decision-making.
+## Features
 
-## Deployment:
-Create a user interface or a web application (e.g., using Flask or Streamlit) to make predictions. Ensure that the system is user-friendly and interpretable for end-users.
+- **4 ML Models** — Diabetes, Heart Disease, Cardiovascular (Framingham), and Multi-Disease symptom predictor (40+ diseases)
+- **AI Health Recommendations** — Curated tips per disease, shown after every prediction
+- **Test History** — View, delete individual records, or export all as CSV
+- **Appointment Booking** — Book a doctor appointment directly from the prediction result
+- **Persistent Auth** — Login sessions survive backend restarts (SQLite-backed tokens)
+- **Light UI** — Clean, responsive React frontend built with Tailwind CSS
 
-## Documentation:
-Document your work thoroughly, including your methodology, results, and any challenges faced. This is essential for presenting your project.
+---
 
-## Ethical Considerations:
-Address any ethical concerns related to handling medical data and making predictions that might impact patient health.
+## Tech Stack
 
-# Additional Considerations:
-## Collaborate with Experts:
-If possible, collaborate with medical professionals to ensure the clinical relevance of your system.
-## Stay Updated:
-Follow the latest research and advancements in ML and DL applied to healthcare to incorporate state-of-the-art techniques.
-## Security and Privacy:
-Ensure that your system complies with data protection regulations and handles sensitive information securely.
+| Layer    | Technology                          |
+|----------|-------------------------------------|
+| Frontend | React (Vite), Tailwind CSS, Lucide  |
+| Backend  | FastAPI, Uvicorn                    |
+| ML       | scikit-learn (pickle models)        |
+| Database | SQLite (auth + history)             |
 
+---
 
-# Overall, this project can be a comprehensive and impactful choice, showcasing your skills in ML, DL, and their application to real-world problems.
+## Running Locally
 
-### here is the link for live project:
-#### username:example
-#### password:example1
+### Backend
+```bash
+pip install -r backend_requirements.txt
+python -m uvicorn backend:app --reload --port 8000
+```
 
-[![Project](https://img.shields.io/badge/Visit-APP-orange?style=for-the-badge)](https://diseaseprediction-rzjuyyucpc4ucyprpxgrjc.streamlit.app/)
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
+App runs at `http://localhost:5173`.
 
+---
 
+## Why It's a Good Choice
+
+Health care and medical diagnosis are critical areas where technology can make a significant difference. This project demonstrates:
+
+- **Advanced ML techniques** — decision trees, random forests, SVMs, logistic regression
+- **Real-world data handling** — preprocessing, feature engineering, imbalanced datasets
+- **Full-stack engineering** — REST API, React SPA, SQLite persistence, token auth
+- **Practical impact** — early disease detection and doctor appointment booking
+
+---
+
+## Ethical Considerations
+
+This tool is for educational and informational purposes only. Predictions should not replace professional medical advice. Always consult a qualified healthcare provider for diagnosis and treatment.
